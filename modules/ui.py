@@ -751,16 +751,36 @@ def create_preview(parent: ctk.CTkToplevel) -> ctk.CTkToplevel:
 
 
 def update_status(text: str) -> None:
-    status_label.configure(text=_(text))
-    ROOT.update()
+    translated = _(text)
+
+    def _do():
+        if status_label is not None:
+            status_label.configure(text=translated)
+
+    if ROOT is not None and ROOT.winfo_exists():
+        ROOT.after(0, _do)
 
 
 def update_pop_status(text: str) -> None:
-    popup_status_label.configure(text=_(text))
+    translated = _(text)
+
+    def _do():
+        if popup_status_label is not None and POPUP is not None and POPUP.winfo_exists():
+            popup_status_label.configure(text=translated)
+
+    if ROOT is not None and ROOT.winfo_exists():
+        ROOT.after(0, _do)
 
 
 def update_pop_live_status(text: str) -> None:
-    popup_status_label_live.configure(text=_(text))
+    translated = _(text)
+
+    def _do():
+        if popup_status_label_live is not None and POPUP_LIVE is not None and POPUP_LIVE.winfo_exists():
+            popup_status_label_live.configure(text=translated)
+
+    if ROOT is not None and ROOT.winfo_exists():
+        ROOT.after(0, _do)
 
 
 def update_tumbler(var: str, value: bool) -> None:
@@ -1327,8 +1347,9 @@ def create_webcam_preview(camera_index: int):
 
         ROOT.after(16, _display_next_frame)
 
-    # Kick off the non-blocking display loop
-    ROOT.after(0, _display_next_frame)
+    # Kick off the non-blocking display loop (small delay to let PREVIEW
+    # finish deiconify before the first state check)
+    ROOT.after(100, _display_next_frame)
 
 
 def create_source_target_popup_for_webcam(
