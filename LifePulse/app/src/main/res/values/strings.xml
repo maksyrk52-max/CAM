@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LifePulse</string>
+    <string name="check_in">Check-in</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="settings">Settings</string>
+    <string name="how_are_you">How are you feeling?</string>
+    <string name="add_note">Add a note</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="daily_insight">Daily Insight</string>
+    <string name="weekly_overview">Weekly Overview</string>
+    <string name="mood_score">Mood Score</string>
+    <string name="energy_level">Energy Level</string>
+    <string name="sleep_quality">Sleep Quality</string>
+    <string name="record_audio">Record Audio</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="no_entries_yet">No entries yet. Start your journey!</string>
+    <string name="correlation_found">Correlation Found</string>
+    <string name="export_data">Export Data</string>
+    <string name="privacy_policy">Your data stays on this device. Always.</string>
+</resources>

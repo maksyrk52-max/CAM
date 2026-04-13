@@ -1,26 +1,67 @@
-__pycache__/
-*.py[cod]
-*$py.class
-*.pyc
-.idea
-.todo
-*.log
-*.backup
-tf_env/
-*.png
-*.mp4
-*.mkv
+```
+# Android
+*.apk
+*.aar
+*.dex
 
-.tmp/
-temp/
-.venv/
+# Gradle
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log Files
+*.log
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.suo
+*.user
+*.userosscache
+*.sln
+*.sw?
+*~
+
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class file
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Debug & Release Folders
+debug/
+release/
+dist/
+
+# Native Libraries
+.libs/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Python (if any Python tools used in project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
 venv/
-env/
-workflow/
-gfpgan/
-models/inswapper_128.onnx
-models/GFPGANv1.4.pth
-*.onnx
-models/DMDNet.pth
-faceswap/
-.vscode/
+.env
+.env.local
+```
